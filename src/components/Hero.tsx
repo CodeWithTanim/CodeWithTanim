@@ -185,21 +185,6 @@ export default function Hero() {
                   </span>
                   Full-Stack Web Engineering & Python Systems
                 </div>
-                <div>
-                  <span
-                    style={{
-                      display: 'block',
-                      fontSize: '0.7rem',
-                      color: 'var(--accent-signal)',
-                      fontWeight: 700,
-                      letterSpacing: '1px',
-                      marginBottom: '3px',
-                    }}
-                  >
-                    TRACK RECORD
-                  </span>
-                  10 Completed Projects · 03 Industry Internships
-                </div>
               </div>
             </div>
 
