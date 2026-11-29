@@ -524,9 +524,9 @@ main {
 
 .hero-photo-img {
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center;
+  object-position: center top;
   display: block;
 }
 
@@ -885,6 +885,7 @@ main {
   text-transform: uppercase;
   letter-spacing: -0.3px;
   margin-bottom: 10px;
+  overflow-wrap: anywhere;
 }
 
 .project-desc {
@@ -1180,6 +1181,11 @@ main {
 .cert-provider-tag.Internship {
   color: var(--accent-emerald);
   border-color: rgba(16, 185, 129, 0.3);
+}
+
+.cert-provider-tag.Hackathon {
+  color: var(--accent-signal);
+  border-color: rgba(224, 54, 31, 0.35);
 }
 
 .cert-date {
@@ -2189,32 +2195,29 @@ main {
 .education-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
 }
 
 .education-card {
   background-color: var(--bg-panel);
   border: 2px solid var(--border-strong);
-  box-shadow: var(--shadow-md);
-  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  padding: 20px 24px;
   position: relative;
   transition: all var(--transition-smooth);
 }
 
 .education-card:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-md);
   border-color: var(--accent-signal);
 }
 
 .edu-card-header {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 20px;
-  border-bottom: 2px solid var(--border-strong);
-  padding-bottom: 18px;
-  margin-bottom: 18px;
   flex-wrap: wrap;
 }
 
