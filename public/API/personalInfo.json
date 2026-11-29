@@ -1,0 +1,572 @@
+{
+  "personal_info": {
+    "full_name": "MD SAMIUR RAHMAN TANIM",
+    "phone": "+8801326157012",
+    "email": "codewithtanim@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/codewithtanim/",
+    "github": "https://github.com/CodeWithTanim",
+    "father_s_name": "MD MAFIZUR RAHMAN",
+    "mother_s_name": "MST SABINA KHATUN",
+    "blood_group": "AB+",
+    "gender": "Male",
+    "religion": "Islam",
+    "marital_status": "Married",
+    "nationality": "Bangladeshi",
+    "present_address": "Guwahati - 781026, Assam, India",
+    "permanent_address": "Pabna - 6682, Bangladesh"
+  },
+  "education": [
+    {
+      "degree": "SSC/10",
+      "institution": "Bogura Zilla School, Bogura",
+      "graduation_year": 2020,
+      "result": "GPA 5.00/5.00"
+    },
+    {
+      "degree": "HSC/12",
+      "institution": "Bogura Cantonment Public School & College, Bogura",
+      "graduation_year": 2022,
+      "result": "GPA 4.92/5.00"
+    },
+    {
+      "degree": "B. Tech (CSE)",
+      "institution": "Assam down town University",
+      "graduation_year": 2027,
+      "result": "Pursuing"
+    }
+  ],
+  "skills": [
+    "Python",
+    "HTML/CSS",
+    "JavaScript",
+    "ReactJS",
+    "NextJS",
+    "BetterAuth",
+    "MongoDB",
+    "MySQL",
+    "PHP",
+    "Digital Marketing"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "FixMate",
+      "description": "FixMate is a modern, full-stack repair service booking platform built with Next.js. It connects customers with verified technicians for smartphone, laptop, and home appliance repairs, featuring service browsing, booking management, role-based dashboards, real-time job tracking, and secure Stripe payments.",
+      "repository_url": "https://github.com/CodeWithTanim/FixMate",
+      "repository_server": "https://github.com/CodeWithTanim/FixMate-Server",
+      "live_url": "https://fix-mate-flame.vercel.app/",
+      "date": "Nov 22, 2026"
+    },
+    {
+      "id": 2,
+      "name": "TeleCloud",
+      "description": "Personal cloud storage web app that uses a private Telegram channel through MTProto.",
+      "repository_url": "https://github.com/CodeWithTanim/TeleCloud",
+      "live_url": null,
+      "date": "Nov 15, 2026"
+    },
+    {
+      "id": 3,
+      "name": "care-circle",
+      "description": "Elderly care platform with shared medication schedules, dose tracking, appointments, vitals, email reminders, and a Gemini-powered assistant.",
+      "repository_url": "https://github.com/CodeWithTanim/care-circle",
+      "live_url": "https://care-circle-ochre.vercel.app/",
+      "date": "Nov 15, 2026"
+    },
+    {
+      "id": 4,
+      "name": "OmniShield-AI",
+      "description": "Fraud defense platform for citizens, retail shops, and factories. Covers scam detection, UPI and phishing defense, fake procurement alerts, and explanations for flagged threats.",
+      "repository_url": "https://github.com/CodeWithTanim/OmniShield-AI",
+      "live_url": "https://omnishield-ai-eight.vercel.app/",
+      "date": "Nov 15, 2026"
+    },
+    {
+      "id": 5,
+      "name": "RanginSutarBunon",
+      "description": "E-commerce site for handmade crochet products, built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and MongoDB Atlas.",
+      "repository_url": "https://github.com/CodeWithTanim/RanginSutarBunon",
+      "live_url": "https://rangin-sutar-bunon.vercel.app/",
+      "date": "Nov 10, 2026"
+    },
+    {
+      "id": 6,
+      "name": "FormFarm",
+      "description": "Formspree-style SaaS for handling form submissions.",
+      "repository_url": "https://github.com/CodeWithTanim/FormFarm",
+      "live_url": null,
+      "date": "Nov 8, 2026"
+    },
+    {
+      "id": 7,
+      "name": "StudioSpace",
+      "description": "Marketplace for creative studios with listings, transparent pricing, live availability, and reservation management.",
+      "repository_url": "https://github.com/CodeWithTanim/StudioSpace",
+      "repository_server": "https://github.com/CodeWithTanim/StudioSpace-Server",
+      "live_url": "https://studiospace-tau.vercel.app/",
+      "date": "Nov 3, 2026"
+    },
+    {
+      "id": 8,
+      "name": "resource-share-platform",
+      "description": "Institutional platform for sharing campus equipment, laboratories, and specialized facilities.",
+      "repository_url": "https://github.com/CodeWithTanim/resource-share-platform",
+      "live_url": "https://resource-share-platform-xi.vercel.app/",
+      "date": "Oct 29, 2026"
+    },
+    {
+      "id": 9,
+      "name": "Telegram-Parallel",
+      "description": "Desktop app for managing multiple Telegram accounts, built with Electron, Vite, and Tailwind CSS.",
+      "repository_url": "https://github.com/CodeWithTanim/Telegram-Parallel",
+      "live_url": null,
+      "date": "Oct 19, 2026"
+    },
+    {
+      "id": 10,
+      "name": "THB-VISA-Agency",
+      "description": "Rebuilt the THB VISA SERVICES LTD. website as a static site with updated navigation and SEO improvements.",
+      "repository_url": "https://github.com/CodeWithTanim/THB-VISA-Agency",
+      "live_url": "https://codewithtanim.github.io/THB-VISA-Agency/",
+      "date": "Oct 16, 2026"
+    },
+    {
+      "id": 11,
+      "name": "Urban-Dental-Clinic",
+      "description": "Clinic website where patients can browse dental services, learn about providers, and book appointments.",
+      "repository_url": "https://github.com/CodeWithTanim/Urban-Dental-Clinic",
+      "live_url": "https://codewithtanim.github.io/Urban-Dental-Clinic/",
+      "date": "Oct 16, 2026"
+    },
+    {
+      "id": 12,
+      "name": "Privacy-Snap",
+      "description": "Browser-based tool for inspecting and removing metadata from JPEG, PNG, and WebP images locally, without uploads or image re-encoding.",
+      "repository_url": "https://github.com/CodeWithTanim/Privacy-Snap",
+      "live_url": "https://privacy-snap.vercel.app/",
+      "date": "Oct 16, 2026"
+    },
+    {
+      "id": 13,
+      "name": "WhatsAppDebtNotifier",
+      "description": "Python script that reads contacts from Excel and sends personalized WhatsApp repayment reminders.",
+      "repository_url": "https://github.com/CodeWithTanim/WhatsAppDebtNotifier",
+      "live_url": null,
+      "date": "Oct 15, 2026"
+    },
+    {
+      "id": 14,
+      "name": "Bangladesh_Students_Community_Contest",
+      "description": "Contest submission website for Bangladeshi students at Assam down town University, designed for Hostinger shared hosting.",
+      "repository_url": "https://github.com/CodeWithTanim/Bangladesh_Students_Community_Contest",
+      "live_url": null,
+      "date": "Oct 14, 2026"
+    },
+    {
+      "id": 15,
+      "name": "Bazar-dor",
+      "description": "Bengali-localized web app for viewing, comparing, and tracking daily commodity prices across major markets in Bangladesh.",
+      "repository_url": "https://github.com/CodeWithTanim/Bazar-dor",
+      "live_url": "https://bazardor-lemon.vercel.app/",
+      "date": "Oct 9, 2026"
+    },
+    {
+      "id": 16,
+      "name": "InvestFlow",
+      "description": "High Yield Investment Program and financial asset management platform.",
+      "repository_url": "https://github.com/CodeWithTanim/InvestFlow",
+      "live_url": null,
+      "date": "Oct 7, 2026"
+    },
+    {
+      "id": 17,
+      "name": "WhatsApp-Group-Cleaner-Bot",
+      "description": "Node.js bot for authorized WhatsApp group administration. Supports confirmed bulk removal of non-admin members, keeps admins in the group, and reports results.",
+      "repository_url": "https://github.com/CodeWithTanim/WhatsApp-Group-Cleaner-Bot",
+      "live_url": null,
+      "date": "Sep 25, 2026"
+    },
+    {
+      "id": 18,
+      "name": "Online Learning Management System",
+      "description": "Responsive LMS built with Vue 3, TypeScript, Pinia, Vue Router, Tailwind CSS, Django REST Framework, and PostgreSQL.",
+      "repository_url": "https://github.com/CodeWithTanim/Online-Learning-Management-System",
+      "live_url": null,
+      "date": "Aug 19, 2026"
+    },
+    {
+      "id": 19,
+      "name": "Full-Stack E-Commerce Store",
+      "description": "Storefront and admin panel built with Next.js 16, Prisma, and MySQL. Includes Stripe, cash-on-delivery workflows, and cookie-based sessions.",
+      "repository_url": "https://github.com/CodeWithTanim/Full-Stack-E-Commerce",
+      "live_url": null,
+      "date": "Aug 7, 2026"
+    },
+    {
+      "id": 20,
+      "name": "WhatsApp-Parallel",
+      "description": "Desktop app for managing multiple WhatsApp accounts, built with Electron, Vite, and Tailwind CSS.",
+      "repository_url": "https://github.com/CodeWithTanim/WhatsApp-Parallel",
+      "live_url": null,
+      "date": "May 14, 2026"
+    },
+    {
+      "id": 21,
+      "name": "GHOST HAND",
+      "description": "Modular Windows automation system controlled through Telegram.",
+      "repository_url": "https://github.com/CodeWithTanim/GHOST-HAND",
+      "live_url": null,
+      "date": "May 9, 2026"
+    },
+    {
+      "id": 22,
+      "name": "RED-EYE-LEAD-HUNTER",
+      "description": "Chrome extension for collecting business leads from Google Maps.",
+      "repository_url": "https://github.com/CodeWithTanim/RED-EYE-LEAD-HUNTER",
+      "live_url": null,
+      "date": "Apr 28, 2026"
+    },
+    {
+      "id": 23,
+      "name": "EduTrack",
+      "description": "Homework management application.",
+      "repository_url": "https://github.com/CodeWithTanim/EduTrack",
+      "live_url": null,
+      "date": "Apr 18, 2026"
+    },
+    {
+      "id": 24,
+      "name": "Nitro-Rush",
+      "description": "High-speed racing game.",
+      "repository_url": "https://github.com/CodeWithTanim/Nitro-Rush",
+      "live_url": null,
+      "date": "Mar 12, 2026"
+    },
+    {
+      "id": 25,
+      "name": "Ai-Image-Generator",
+      "description": "SaaS platform for AI-powered image generation.",
+      "repository_url": "https://github.com/CodeWithTanim/Ai-Image-Generator",
+      "live_url": null,
+      "date": "Nov 27, 2025"
+    },
+    {
+      "id": 26,
+      "name": "Data-Splitter",
+      "description": "Desktop application that splits large TXT, XLSX, XML, and CSV files into smaller parts, with configurable settings and batch processing.",
+      "repository_url": "https://github.com/CodeWithTanim/Data-Splitter",
+      "live_url": null,
+      "date": "Oct 18, 2025"
+    },
+    {
+      "id": 27,
+      "name": "TaskFlow",
+      "description": "Task management application.",
+      "repository_url": "https://github.com/CodeWithTanim/TaskFlow",
+      "live_url": null,
+      "date": "Oct 9, 2025"
+    },
+    {
+      "id": 28,
+      "name": "Cryptography-Algorithms-Implementation",
+      "description": "Python implementations of classical and modern cryptography algorithms.",
+      "repository_url": "https://github.com/CodeWithTanim/Cryptography-Algorithms-Implementation",
+      "live_url": null,
+      "date": "Aug 31, 2025"
+    },
+    {
+      "id": 29,
+      "name": "Password-Cracking-and-Hashing-Algorithms",
+      "description": "Educational project on password security and hashing algorithms.",
+      "repository_url": "https://github.com/CodeWithTanim/Password-Cracking-and-Hashing-Algorithms",
+      "live_url": null,
+      "date": "Aug 31, 2025"
+    },
+    {
+      "id": 30,
+      "name": "Custom-Ransomware-Simulation",
+      "description": "Educational simulation covering encryption and decryption.",
+      "repository_url": "https://github.com/CodeWithTanim/Custom-Ransomware-Simulation",
+      "live_url": null,
+      "date": "Aug 31, 2025"
+    },
+    {
+      "id": 31,
+      "name": "Automated-Resume-Parser",
+      "description": "Extracts structured information from résumés using Python.",
+      "repository_url": "https://github.com/CodeWithTanim/automated-resume-parser",
+      "live_url": null,
+      "date": "Jun 16, 2025"
+    },
+    {
+      "id": 32,
+      "name": "Real-Time-Stock-Market-Dashboard",
+      "description": "Interactive Python dashboard for real-time stock market data.",
+      "repository_url": "https://github.com/CodeWithTanim/real-time-stock-market-dashboard",
+      "live_url": null,
+      "date": "Jun 15, 2025"
+    },
+    {
+      "id": 33,
+      "name": "Online-Quiz-App",
+      "description": "Interactive web app for taking quizzes.",
+      "repository_url": "https://github.com/CodeWithTanim/Online-Quiz-App",
+      "live_url": null,
+      "date": "Mar 29, 2025"
+    },
+    {
+      "id": 34,
+      "name": "Tik-Tak-Toe",
+      "description": "A tic-tac-toe game.",
+      "repository_url": "https://github.com/CodeWithTanim/Tik-Tak-Toe",
+      "live_url": null,
+      "date": "Feb 23, 2025"
+    },
+    {
+      "id": 35,
+      "name": "ENC",
+      "description": "Encrypts Python scripts.",
+      "repository_url": "https://github.com/CodeWithTanim/ENC",
+      "live_url": null,
+      "date": "Jan 30, 2025"
+    },
+    {
+      "id": 36,
+      "name": "Password Generator",
+      "description": "Generates strong passwords.",
+      "repository_url": "https://github.com/CodeWithTanim/Password-Generator",
+      "live_url": null,
+      "date": "Oct 20, 2024"
+    },
+    {
+      "id": 37,
+      "name": "Cosmetics Products Management System",
+      "description": "Website for managing cosmetics products.",
+      "repository_url": "https://github.com/CodeWithTanim/Cosmetics-Product-Management-System",
+      "live_url": null,
+      "date": "Oct 2024"
+    },
+    {
+      "id": 38,
+      "name": "Unclickable Love",
+      "description": "A playful website with an unclickable button.",
+      "repository_url": "https://github.com/CodeWithTanim/Unclickable-Love",
+      "live_url": null,
+      "date": "Feb 20, 2024"
+    },
+    {
+      "id": 39,
+      "name": "TERMUX-PRO-SETUP",
+      "description": "Automates Termux setup.",
+      "repository_url": "https://github.com/CodeWithTanim/TERMUX-SETUP-PRO",
+      "live_url": null,
+      "date": "Oct 19, 2023"
+    }
+  ],
+  "internships": [
+    {
+      "role": "Python Developer",
+      "organization": "Codec Technologies",
+      "start_date": "June 10, 2025",
+      "end_date": "July 10, 2025"
+    },
+    {
+      "role": "Cyber Security",
+      "organization": "Codec Technologies",
+      "start_date": "July 01, 2025",
+      "end_date": "August 31, 2025"
+    },
+    {
+      "role": "Web Developer",
+      "organization": "Codec Technologies",
+      "start_date": "July 01, 2026",
+      "end_date": "August 31, 2026"
+    }
+  ],
+  "hackathons": [
+    {
+      "name": "Smart India Hackathon (SIH)",
+      "project_url": "https://github.com/atikurrahmanxm/namaste-icd11-fhir-integration-sih2025",
+      "live_url": null,
+      "organizer": "MIC & AICTE",
+      "achievement": "Round 2 Prototype",
+      "date": "2025"
+    },
+    {
+      "name": "Code Conqueror India 2026",
+      "project_url": "https://github.com/CodeWithTanim/resource-share-platform",
+      "live_url": "https://resource-share-platform-xi.vercel.app/",
+      "organizer": "We Code Coders & inkloom",
+      "achievement": null,
+      "date": "28-30 October 2026"
+    },
+    {
+      "name": "PromptWars x Catalyst",
+      "project_url": "https://github.com/CodeWithTanim/care-circle",
+      "live_url": "https://care-circle-ochre.vercel.app/",
+      "organizer": "MnM (Makers Need More)",
+      "achievement": "Top 150",
+      "date": "15 November 2026"
+    },
+    {
+      "name": "VibeX Codes 26",
+      "project_url": "https://github.com/CodeWithTanim/OmniShield-AI",
+      "live_url": "https://omnishield-ai-eight.vercel.app/",
+      "organizer": "VibeX Codes 26 Committee",
+      "achievement": "Top 40",
+      "date": "15-17 November 2025"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Operating Systems Fundamentals",
+      "issuer": "Akamai Technologies, Inc.",
+      "completed": "May 2025",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Social Impact Strategy: Tools for Entrepreneurs and Innovators",
+      "issuer": "University of Pennsylvania",
+      "completed": "May 2025",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Introduction to Hardware and Operating Systems",
+      "issuer": "IBM",
+      "completed": "March 2025",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Introduction to Python Programming",
+      "issuer": "University of Pennsylvania",
+      "completed": "November 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "International Leadership and Organizational Behavior",
+      "issuer": "Università Bocconi",
+      "completed": "November 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Foundations of Digital Marketing and E-commerce",
+      "issuer": "Google",
+      "completed": "October 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Communication Skills for Engineering Scholars",
+      "issuer": "Politecnico di Milano",
+      "completed": "October 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Play It Safe: Manage Security Risks",
+      "issuer": "Google",
+      "completed": "May 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Foundations of Cybersecurity",
+      "issuer": "Google",
+      "completed": "May 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Introduction to Python for Cybersecurity",
+      "issuer": "Infosec",
+      "completed": "May 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Ethics, Technology and Engineering",
+      "issuer": "Eindhoven University of Technology • 4TU.Ethics",
+      "completed": "May 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "English for Career Development",
+      "issuer": "University of Pennsylvania",
+      "completed": "April 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Build a Professional Resume using Canva",
+      "issuer": "Coursera",
+      "completed": "April 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Qualitative Research Design",
+      "issuer": "Emory University",
+      "completed": "April 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Programming for Everybody (Getting Started with Python)",
+      "issuer": "University of Michigan",
+      "completed": "January 2024",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Programming with JavaScript",
+      "issuer": "Meta",
+      "completed": "December 2023",
+      "platform": "Coursera"
+    },
+    {
+      "title": "Project Management with ChatGPT: Complete Guide",
+      "issuer": "Udemy",
+      "description": "Learned to apply ChatGPT for project planning, task automation, documentation, and workflow optimization.",
+      "issued": "May 30, 2024"
+    },
+    {
+      "title": "Ultimate Adobe Photoshop CC Masterclass Basics To Advanced",
+      "issuer": "Udemy",
+      "description": "Mastered Photoshop fundamentals to advanced techniques for professional image editing and graphic design.",
+      "issued": "May 26, 2024"
+    },
+    {
+      "title": "T-Shirt Design Masterclass in Photoshop | Sell Your T-Shirt",
+      "issuer": "Udemy",
+      "description": "Learned to create custom T-shirt designs in Photoshop and prepare them for online sales and print-on-demand platforms.",
+      "issued": "May 26, 2024"
+    },
+    {
+      "title": "Essential Photoshop Course for Beginner to Advanced",
+      "issuer": "Udemy",
+      "description": "Gained comprehensive knowledge of Photoshop tools and workflows, from basic editing to advanced graphic design techniques.",
+      "issued": "May 26, 2024"
+    },
+    {
+      "title": "CSS (Basic)",
+      "issuer": "HackerRank",
+      "description": "Certificate of Accomplishment",
+      "issued": "Oct 26, 2024"
+    },
+    {
+      "title": "Java (Basic)",
+      "issuer": "HackerRank",
+      "description": "Certificate of Accomplishment",
+      "issued": "Oct 26, 2024"
+    },
+    {
+      "title": "Problem Solving (Basic)",
+      "issuer": "HackerRank",
+      "description": "Certificate of Accomplishment",
+      "issued": "Dec 05, 2024"
+    },
+    {
+      "title": "Problem Solving (Intermediate)",
+      "issuer": "HackerRank",
+      "description": "Certificate of Accomplishment",
+      "issued": "Dec 05, 2024"
+    },
+    {
+      "title": "Python (Basic)",
+      "issuer": "HackerRank",
+      "description": "Certificate of Accomplishment",
+      "issued": "Dec 05, 2024"
+    }
+  ]
+}
