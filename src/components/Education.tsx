@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { EDUCATION } from '@/data/portfolioData';
-import { GraduationCap, Calendar, MapPin, Award, CheckCircle2 } from 'lucide-react';
+import { GraduationCap, Calendar, MapPin, Award } from 'lucide-react';
 
 export default function Education() {
   return (
@@ -14,39 +14,29 @@ export default function Education() {
         </div>
 
         <div>
-          <div className="section-header-flex">
-            <div>
-              <h2 className="section-heading-title">Educational Qualifications</h2>
-              <p className="section-sub-desc">
-                Academic foundation in Computer Science & Engineering, mathematics, and software development.
-              </p>
-            </div>
-            <div className="badge-counter mono">
-              {EDUCATION.length} QUALIFICATIONS
-            </div>
-          </div>
+          <h2 className="section-heading-title" style={{ marginBottom: '20px' }}>
+            Education
+          </h2>
 
           <div className="education-list">
-            {EDUCATION.map((edu, index) => (
+            {EDUCATION.map((edu) => (
               <div key={edu.id} className="education-card">
                 <div className="edu-card-header">
                   <div className="edu-title-group">
                     <div className="edu-icon-badge">
-                      <GraduationCap size={22} />
+                      <GraduationCap size={20} />
                     </div>
                     <div>
                       <div className="edu-level-eyebrow mono">
-                        <span>
-                          {edu.status === 'Pursuing'
-                            ? 'UNDERGRADUATE DEGREE · 4TH YEAR'
-                            : edu.id === 'edu-2'
-                            ? 'HIGHER SECONDARY (HSC · 12TH)'
-                            : 'SECONDARY SCHOOL (SSC · 10TH)'}
-                        </span>
-                        {edu.board && <span className="edu-board-tag">· {edu.board}</span>}
+                        <span>{edu.status === 'Pursuing' ? 'Undergraduate' : 'Schooling'}</span>
+                        {edu.board && <span className="edu-board-tag"> · {edu.board}</span>}
                       </div>
                       <h3 className="edu-degree-title">{edu.degree}</h3>
                       <div className="edu-institution-name">{edu.institution}</div>
+                      <div className="edu-location mono" style={{ marginTop: '6px' }}>
+                        <MapPin size={12} />
+                        <span>{edu.location}</span>
+                      </div>
                     </div>
                   </div>
 
@@ -62,29 +52,6 @@ export default function Education() {
                       </div>
                     )}
                   </div>
-                </div>
-
-                <div className="edu-card-body">
-                  <div className="edu-location mono">
-                    <MapPin size={13} />
-                    <span>{edu.location}</span>
-                  </div>
-
-                  <p className="edu-desc">{edu.description}</p>
-
-                  {edu.highlights && edu.highlights.length > 0 && (
-                    <div className="edu-highlights-wrap">
-                      <div className="edu-highlights-title mono">Key Academic Highlights & Curriculum:</div>
-                      <ul className="edu-highlights-list">
-                        {edu.highlights.map((item, hIdx) => (
-                          <li key={hIdx}>
-                            <CheckCircle2 size={14} className="edu-check-icon" />
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
                 </div>
               </div>
             ))}
