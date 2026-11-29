@@ -9,11 +9,11 @@ export default function CertBanner() {
   return (
     <section className="section-block" style={{ padding: '60px 0' }}>
       <div className="cert-banner-box">
-        <div className="cert-banner-metric mono">{CERTIFICATES.length}+</div>
+        <div className="cert-banner-metric mono">{CERTIFICATES.length}</div>
         <div className="cert-banner-text">
           <h3>Verified Credentials & Achievements</h3>
           <p>
-            Includes Google Cybersecurity, Meta Front-End JavaScript, Coursera, Udemy, and software engineering internships.
+            Includes Meta JavaScript, Google Cybersecurity, HackerRank Problem Solving, UPenn, Akamai, hackathons, and software engineering internships.
           </p>
         </div>
         <Link href="/certificates" className="btn-primary">
