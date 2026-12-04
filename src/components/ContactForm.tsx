@@ -178,7 +178,7 @@ export default function ContactForm() {
     <section id="contact" className="section-block">
       <div className="section-grid">
         <div className="section-index-badge">
-          <span className="number">07</span>
+          <span className="number">09</span>
           <span className="label">Contact</span>
         </div>
 
